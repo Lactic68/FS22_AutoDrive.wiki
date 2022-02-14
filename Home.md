@@ -1,7 +1,3 @@
-## Avertissement :
-Vous êtes ici sur le wiki francophone du mod Autodrive.
-Il s'agit à la base d'une traduction du Wiki original avec des ajouts au fur et à mesure du développement du mod.
-
 # Présentation
 
 AutoDrive est un outil polyvalent permettant à vos véhicules de circuler de manière autonome au sein de n'importe quelle carte de Farming Simulator 22. Le mod s'appuie sur un réseau interconnecté de points enregistrés et de destinations personnalisées que vous aurez placés méticuleusement sur la carte.
@@ -11,3 +7,7 @@ Au premier lancement du mod dans votre partie, celui-ci vous proposera une créa
 Lorsque toutes les destinations sont correctement connectées au réseau, AutoDrive fonctionne plus au moins comme un système de navigation classique. Il va calculer le chemin le plus court vers la destination souhaitée en se basant sur les points de passage constituants votre réseau. Il est donc **primordial **de s'assurer que tous les points sont connectés au réseau. Si AutoDrive détecte un point déconnecté, il est marqué d'un "X" et vous devrez soit le supprimer ou le connecter pour qu'il soit utilisable.
 
 Si vous avez des questions ou une demande de support, il existe un discord officiel de l'Autodrive : [https://discord.gg/9D4B5hX](https://discord.gg/9D4B5hX).
+
+## Avertissement
+Vous êtes ici sur le wiki francophone du mod Autodrive.
+Il s'agit à la base d'une traduction du Wiki original (FS19) avec des ajouts au fur et à mesure du développement du mod pour FS22.
