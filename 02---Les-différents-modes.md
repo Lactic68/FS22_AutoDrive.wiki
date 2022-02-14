@@ -2,16 +2,16 @@ Les modes de conduite
 
 AutoDrive propose différents modes pour effectuer différentes actions.
 
-![ModeConduite](https://user-images.githubusercontent.com/70093234/153931261-95fd4e54-276d-4fc0-9c3e-709aaf04f224.png)
-## 1. Conduite seule
+
+## 1. Conduite seule ![ModeConduite](https://user-images.githubusercontent.com/70093234/153931261-95fd4e54-276d-4fc0-9c3e-709aaf04f224.png)
 Dans ce mode, le véhicule actuel prendra le point le plus approprié (selon sa direction et sa distance actuelles) ou simplement le plus proche. Si vous lancez AutoDrive, il calculera automatiquement le chemin le plus court entre ce point et la destination sélectionnée, commencera à conduire et s'arrêtera à la destination. Il s'agit du mode le plus simple et le mieux adapté pour tester vos nouveaux itinéraires.
 
-![ModeDechargement](https://user-images.githubusercontent.com/70093234/153931293-e15dc8a9-9aa3-447c-8bc4-d487aa903692.png)
-## 2. Livrer
+
+## 2. Livrer ![ModeDechargement](https://user-images.githubusercontent.com/70093234/153931293-e15dc8a9-9aa3-447c-8bc4-d487aa903692.png)
 Dans ce mode, AutoDrive conduira le véhicule comme dans le mode " Conduite seule ", mais il déchargera en plus la remorque actuelle à la destination, si un déclencheur de déchargement est détecté. Le point de destination doit être créé derrière le déclencheur de déchargement, de sorte que les véhicules avec de longues remorques atteignent le déclencheur de déchargement avant d'atteindre la destination. Le conducteur s'arrêtera à la destination, qu'elle soit vide ou non. Si vous remarquez que votre point de destination n'est pas assez éloigné, vous pouvez facilement déplacer la destination ou la créer au point suivant sans avoir à supprimer le point lui-même.
 
-![ModeChargeEtDecharge](https://user-images.githubusercontent.com/70093234/153931312-e59dcf73-ec7a-499a-b41e-fdc6677267bc.png)
-3. Ramassage et livraison :
+
+## 3. Ramassage et livraison ![ModeChargeEtDecharge](https://user-images.githubusercontent.com/70093234/153931312-e59dcf73-ec7a-499a-b41e-fdc6677267bc.png)
 Dans ce mode, vous devez sélectionner 2 destinations cibles : la 1ère est pour le chargement et la 2ème pour le déchargement. Vous devez également sélectionner le fruit/produit à charger. Si l'AutoDrive est activé, il examine le niveau de remplissage actuel des remorques/appareils connectés. Si cette valeur est supérieure au niveau de " Déchargement à " (voir les paramètres), le conducteur se dirige directement vers la destination de déchargement. Sinon, il se dirigera d'abord vers la destination de chargement. En fonction du paramètre sélectionné ('Sur silo emtpy'), le conducteur attendra à la destination de chargement que le niveau de remplissage dépasse le niveau de 'Déchargement à' ou il continuera vers la destination de déchargement. Dans tous les cas, le conducteur essaiera d'abord de charger le type de remplissage sélectionné sur n'importe quel déclencheur disponible dans la plage prévue (voir les paramètres) avant la destination du chargement. En outre, vous pouvez sélectionner un compteur de répétitions avant de démarrer le chauffeur. Si vous réglez ce compteur sur 2, le conducteur s'arrêtera après avoir atteint 2 fois la destination de déchargement. Si ce paramètre (voir HUD) est laissé par défaut, le conducteur démarrera toujours le cycle suivant.
 
 ![ModeRavitaillement](https://user-images.githubusercontent.com/70093234/153931351-9617abb9-9c5d-411a-93b2-9184cf7d887e.png)
