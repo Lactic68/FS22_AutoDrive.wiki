@@ -27,7 +27,6 @@ Seuil de déchargement à partir duquel le conducteur se rendra au point de déc
 Distance de détection du déclencheur avant d'atteindre le point de destination
 
 ![QuantiteBouclesTrajet](https://user-images.githubusercontent.com/70093234/154052646-224b3233-084f-42f9-84ba-7235293bd189.png)
-
 Choix de la quantité de boucles à effectuer pour le trajet
 
 
