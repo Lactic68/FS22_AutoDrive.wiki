@@ -39,6 +39,7 @@ Ce mode est destiné à être utilisé comme mode de remplissage pour les travau
 Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre conducteur puisse travailler dans un champ en suivant le courseplay et ensuite puisse aller se recharger en suivant un trajet Autodrive et revenir dans le champ pour continuer son travail.
 
 **Création de la course CP dans le champ**
+
 1.Depuis le menu des ouvriers, choisir la création de tâches CP:Travail.
 2.Positionner le départ de la course dans le champ souhaité en pointant le curseur dans le champ et en cliquant.
 3.Clic gauche pour placer le point de départ dans le champ.
@@ -48,6 +49,7 @@ Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre 
 ![GenerationCourseCP](https://user-images.githubusercontent.com/70093234/154101117-fbd59821-15fb-47c4-8623-43959f42ae89.png)
 
 **Paramétrage du ravitaillement Autodrive (AD)**
+
 1.Choix du champ où le conducteur devra se rendre.
 2.Choix de la destination où se rendre pour se ravitailler.
 3.Choix de la marchandise à charger.
