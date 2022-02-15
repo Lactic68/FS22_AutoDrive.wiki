@@ -119,7 +119,8 @@ Au démarrage, le conducteur décide s'il doit se rendre au champ ou décharger 
 
 Important : il n'est pas nécessaire d'activer l'AutoDrive pour la moissonneuse. Vous devez juste vous assurer qu'elle dispose bien du même point de destination sélectionné que les autres conducteurs en attente.
 ![AD-Moissonneuse](https://user-images.githubusercontent.com/70093234/154114554-06dcce27-39af-4182-b77c-a4412d5815b2.png)
-Dans l'exemple ci-dessus, la moissonneuse n'appellera que des conducteurs en attente au point de destination du Champ 01.
+
+Dans l'exemple ci-dessus, la moissonneuse n'appellera que des conducteurs en attente au point de destination du Champ 01. Il y a d'ailleurs un message d'erreur pour indiquer qu'actuellement aucun conducteur n'est en attente au champ 01.
 
 Le joueur peut également appeler le déchargeur manuellement en attribuant le raccourci clavier "Appeler le déchargeur" dans les options du jeu et en l'utilisant lorsqu'il est assis dans la moissonneuse. Si la moissonneuse est contrôlée par Courseplay, AutoDrive appellera également un déchargeur s'il détecte que le conducteur de Courseplay veut être déchargé.
 
