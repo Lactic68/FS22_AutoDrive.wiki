@@ -4,11 +4,14 @@ AutoDrive propose différents modes pour effectuer différentes actions.
 
 
 ## 1. Conduite ![ModeConduite](https://user-images.githubusercontent.com/70093234/153931261-95fd4e54-276d-4fc0-9c3e-709aaf04f224.png)
-Dans ce mode, le véhicule actuel prendra le point le plus approprié (selon sa direction et sa distance actuelles) ou simplement le plus proche. Si vous lancez AutoDrive, il calculera automatiquement le chemin le plus court entre ce point et la destination sélectionnée, commencera à conduire et s'arrêtera à la destination. Il s'agit du mode le plus simple et le mieux adapté pour tester vos nouveaux itinéraires.
+Dans ce mode, le véhicule si dirigera vers le point le plus approprié (selon sa direction et sa distance actuelle) ou simplement le plus proche puis calculera automatiquement le chemin le plus court entre ce point et la destination sélectionnée afin de s'y rendre en conduite autonome. Il s'agit du mode le plus simple et le mieux adapté pour tester vos nouveaux itinéraires.
 
 
 ## 2. Livraison ![ModeDechargement](https://user-images.githubusercontent.com/70093234/153931293-e15dc8a9-9aa3-447c-8bc4-d487aa903692.png)
-Dans ce mode, AutoDrive conduira le véhicule comme dans le mode " Conduite seule ", mais il déchargera en plus la remorque actuelle à la destination, si un déclencheur de déchargement est détecté. Le point de destination doit être créé derrière le déclencheur de déchargement, de sorte que les véhicules avec de longues remorques atteignent le déclencheur de déchargement avant d'atteindre la destination. Le conducteur s'arrêtera à la destination, qu'elle soit vide ou non. Si vous remarquez que votre point de destination n'est pas assez éloigné, vous pouvez facilement déplacer la destination ou la créer au point suivant sans avoir à supprimer le point lui-même.
+Dans ce mode, AutoDrive conduira le véhicule comme dans le mode Conduite sauf qu'il effectuera un déchargement s'il détecte une zone de déchargement à proximité immédiate du point de destination. Le point de destination doit être créé légèrement plus loin que la zone de déchargement pour prendre en compte la longueur des remorques afin que le véhicule ne s'arrête pas avant que la remorque soit elle-même dans la zone de déchargement. Le conducteur s'arrêtera à la destination, que la remorque soit vide ou non. Si vous remarquez que votre point de destination n'est pas assez éloigné, vous pouvez facilement bouger le point en mode édition avec un clic droit maintenu sur celui-ci pour le déplacer.
+![MauvaisPlacementPointDechargement](https://user-images.githubusercontent.com/70093234/154048741-48c974e1-138b-40b2-a389-1dd321e2f142.png)
+![BonPlacementPointDechargement](https://user-images.githubusercontent.com/70093234/154048757-926d950d-6f3f-476c-a8a1-45b489f175dd.png)
+
 
 
 ## 3. Chargement et livraison ![ModeChargeEtDecharge](https://user-images.githubusercontent.com/70093234/153931312-e59dcf73-ec7a-499a-b41e-fdc6677267bc.png)
