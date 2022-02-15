@@ -36,20 +36,31 @@ Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre 
 **Création ou chargement de la course CP**
 
 1.Depuis le menu des ouvriers, choisir la création de tâches CP:Travail.
+
 2.Positionner le départ de la course dans le champ souhaité en pointant le curseur dans le champ et en cliquant.
+
 3.Clic gauche pour placer le point de départ dans le champ.
+
 4.Ouvrir le générateur de courses.
+
 5.Choisir vos réglages pour le travail dans le champ.
+
 6.Ouvrir le gestionnaire de course pour enregistrer celle-ci dans un dossier.
+
 ![GenerationCourseCP](https://user-images.githubusercontent.com/70093234/154101117-fbd59821-15fb-47c4-8623-43959f42ae89.png)
 
 **Paramétrage du trajet de déchargement Autodrive (AD)**
 
 1.Choix du champ où le conducteur devra se rendre.
+
 2.Choix de la destination où se rendre pour se décharger.
+
 3.Choix de la marchandise à charger.
+
 4.Mode chargement et livraison.
+
 5.Activation du dialogue avec le CP. Lorsque AD arrivera au champ désiré, il passera le relai à CP. Lorsque l'autochargeuse sera pleine, CP passera le relai à AD pour effectuer le trajet vers le point de déchargement.
+
 6.Démarrage du trajet avec AD.
 ![CPetADChargementDechargement](https://user-images.githubusercontent.com/70093234/154110071-2a3fa4a8-610f-46cc-af71-56569b3461c0.png)
 
@@ -65,20 +76,30 @@ Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre 
 **Création de la course CP dans le champ**
 
 1.Depuis le menu des ouvriers, choisir la création de tâches CP:Travail.
+
 2.Positionner le départ de la course dans le champ souhaité en pointant le curseur dans le champ et en cliquant.
+
 3.Clic gauche pour placer le point de départ dans le champ.
+
 4.Ouvrir le générateur de courses.
+
 5.Choisir vos réglages pour le travail dans le champ.
+
 6.Ouvrir le gestionnaire de course pour enregistrer celle-ci dans un dossier.
 ![GenerationCourseCP](https://user-images.githubusercontent.com/70093234/154101117-fbd59821-15fb-47c4-8623-43959f42ae89.png)
 
 **Paramétrage du ravitaillement Autodrive (AD)**
 
 1.Choix du champ où le conducteur devra se rendre.
+
 2.Choix de la destination où se rendre pour se ravitailler.
+
 3.Choix de la marchandise à charger.
+
 4.Mode chargement uniquement.
+
 5.Activation du dialogue avec le CP. Lorsque AD arrivera au champ désiré, il passera le relai à CP.
+
 6.Démarrage du trajet avec AD.
 ![RavitaillementCP](https://user-images.githubusercontent.com/70093234/154104267-91760374-2791-4931-8680-65a22ab427b4.png)
 
