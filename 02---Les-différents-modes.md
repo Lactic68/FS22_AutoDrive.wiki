@@ -31,7 +31,7 @@ Distance de détection du déclencheur avant d'atteindre le point de destination
 Choix de la quantité de boucles à effectuer pour le trajet
 
 
-## 4. Ravitaillement ![ModeRavitaillement](https://user-images.githubusercontent.com/70093234/153931351-9617abb9-9c5d-411a-93b2-9184cf7d887e.png)
+## 4. Chargement (ravitaillement)![ModeRavitaillement](https://user-images.githubusercontent.com/70093234/153931351-9617abb9-9c5d-411a-93b2-9184cf7d887e.png)
 Ce mode est très similaire au mode Chargement et livraison décrit précédemment, à quelques exceptions près. Il ne tient pas compte du compteur de boucles et n'effectuera pas de déchargement une fois arrivée à la destination cible. A la place, le conducteur s'arrête et désactive l'AutoDrive. 
 Ce mode est destiné à être utilisé comme mode de remplissage pour les travaux aux champs. Ainsi, les semoirs ou les pulvérisateurs peuvent être utilisés sur le terrain et, lorsqu'ils sont vides, envoyés à un point de remplissage. Une fois remplis, ils reviennent à leur destination cible (le champ où ils avaient commencé leur travail). Ce mode peut également être utilisé en conjonction avec le Courseplay. Il vous suffira d'avoir une course du courseplay chargée et d'activer la communication avec l'autodrive pour que les deux mods travaillent de concert.
 
@@ -59,7 +59,10 @@ Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre 
 ![RavitaillementCP](https://user-images.githubusercontent.com/70093234/154104267-91760374-2791-4931-8680-65a22ab427b4.png)
 
 
+**Désactiver l'achat automatique par les ouvriers**
+Pour que cela fonctionne, penser à désactiver les achats automatiques par les ouvriers.
 
+![RavitaillementAI-Off](https://user-images.githubusercontent.com/70093234/154104858-c3145bb5-b397-4b1a-ab9c-a2dcc65913b4.png)
 
 
 
