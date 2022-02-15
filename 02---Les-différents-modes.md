@@ -73,7 +73,7 @@ Ce mode est destiné à être utilisé comme mode de remplissage pour les travau
 ### 4.1 Couplage avec le courseplay (CP)
 Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre conducteur puisse travailler dans un champ en suivant le courseplay et ensuite puisse aller se recharger en suivant un trajet Autodrive et revenir dans le champ pour continuer son travail.
 
-**Création de la course CP dans le champ**
+**Création ou chargement de la course CP dans le champ**
 
 1.Depuis le menu des ouvriers, choisir la création de tâches CP:Travail.
 
@@ -112,12 +112,14 @@ Pour que cela fonctionne, penser à désactiver les achats automatiques par les 
 
 
 ## 5. Déchargement de batteuse/ensileuse ![ModeBatteuse](https://user-images.githubusercontent.com/70093234/153931377-98711077-f91d-40c2-8f53-c3ace5b45d7b.png)
-Dans ce mode, vous pouvez à nouveau définir deux destinations. La première doit être un emplacement de champ d'où une moissonneuse active peut être atteinte. La seconde est à nouveau une destination de déchargement. Il s'agit du premier mode dans lequel les conducteurs AutoDrive sont autorisés à quitter la trajectoire enregistrée et à conduire sur le terrain. Ce mode est assez compliqué et implique de nombreux réglages dans le menu des paramètres. Cette documentation décrira donc d'abord le comportement de base, puis expliquera comment les paramètres affectent le comportement.
+Dans ce mode, devez définir deux destinations. La première doit être un emplacement de champ d'où une moissonneuse active peut être atteinte. La seconde est une destination de déchargement. Il s'agit du premier mode dans lequel les conducteurs AutoDrive sont autorisés à quitter la trajectoire enregistrée et à conduire dans le champ. Ce mode est assez compliqué et implique de nombreux réglages dans le menu des paramètres. Cette documentation décrira donc d'abord le comportement de base, puis expliquera comment les paramètres affectent ce comportement.
 
 ### 5.1 Principes de base
-Au démarrage, le conducteur décide s'il doit se rendre au champ ou décharger d'abord (voir 'Ramassage et livraison'). S'il atteint l'emplacement du champ, il s'enregistre comme conducteur disponible. Si une moissonneuse-batteuse est remplie à 100 % et dispose d'un tuyau prolongé, elle passe automatiquement en revue les déchargeurs enregistrés et choisit celui qui est le plus proche d'elle. En fonction du paramètre "Trouver un déchargeur", tous les conducteurs dans un rayon de 300 mètres sont acceptés (oui) ou seuls les conducteurs ayant la même destination que la moissonneuse-batteuse dans l'AutoDrive Hud (non).
+Au démarrage, le conducteur décide s'il doit se rendre au champ ou décharger d'abord (voir Chargement et livraison). Lorsqu'il atteint l'emplacement du champ, il se signale comme étant disponible. Lorsqu'une moissonneuse-batteuse est remplie à 100 % et a déployé sa goulotte, elle passe automatiquement en revue les conducteurs signalés comme disponibles en attente au point de destination du champ et choisit celui qui est le plus proche d'elle. Seuls les conducteurs ayant la même destination que la moissonneuse-batteuse sont acceptés. Il est donc important que votre moissonneuse et vos conducteurs soient sur la même destination de champ dans l'ATH de l'Autodrive.
 
-Important : il n'est pas nécessaire d'activer l'AutoDrive sur l'abatteuse. Seule la cible sélectionnée est requise.
+Important : il n'est pas nécessaire d'activer l'AutoDrive pour la moissonneuse. Vous devez juste vous assurer qu'elle dispose bien du même point de destination sélectionné que les autres conducteurs en attente.
+![AD-Moissonneuse](https://user-images.githubusercontent.com/70093234/154114554-06dcce27-39af-4182-b77c-a4412d5815b2.png)
+Dans l'exemple ci-dessus, la moissonneuse n'appellera que des conducteurs en attente au point de destination du Champ 01.
 
 Le joueur peut également appeler le déchargeur manuellement en attribuant le raccourci clavier "Appeler le déchargeur" dans les options du jeu et en l'utilisant lorsqu'il est assis dans la moissonneuse. Si la moissonneuse est contrôlée par Courseplay, AutoDrive appellera également un déchargeur s'il détecte que le conducteur de Courseplay veut être déchargé.
 
