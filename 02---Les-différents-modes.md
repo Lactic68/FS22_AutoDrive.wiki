@@ -63,7 +63,7 @@ Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre 
 
 6.Démarrage du trajet avec AD.
 ![CPetADChargementDechargement](https://user-images.githubusercontent.com/70093234/154110071-2a3fa4a8-610f-46cc-af71-56569b3461c0.png)
-
+Dans l'exemple ci-dessus, chargez la même course CP que la batteuse et démarrer au premier point.
 
 
 ## 4. Chargement (ravitaillement)![ModeRavitaillement](https://user-images.githubusercontent.com/70093234/153931351-9617abb9-9c5d-411a-93b2-9184cf7d887e.png)
