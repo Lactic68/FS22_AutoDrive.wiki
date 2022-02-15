@@ -32,7 +32,35 @@ Choix de la quantité de boucles à effectuer pour le trajet
 
 
 ## 4. Ravitaillement ![ModeRavitaillement](https://user-images.githubusercontent.com/70093234/153931351-9617abb9-9c5d-411a-93b2-9184cf7d887e.png)
-Ce mode est très similaire au mode 'Pickup and Deliver' décrit précédemment, à quelques exceptions près. Il ne respecte pas le "compteur de répétition". Il n'y a qu'une destination de chargement et une destination cible à laquelle le conducteur s'arrête et désactive l'AutoDrive. Ce mode est destiné à être utilisé comme mode de remplissage pour les travaux aux champs. Ainsi, les semoirs ou les pulvérisateurs peuvent être démarrés sur le terrain, envoyés à un point de remplissage et revenir ensuite à la destination définie pour le champ. Ce mode peut également être utilisé en conjonction avec Courseplay. Vous devrez sélectionner 'Use AutoDrive for refill/unload' dans le HUD de Courseplay (qui ne fait pas partie de cette documentation).
+Ce mode est très similaire au mode Chargement et livraison décrit précédemment, à quelques exceptions près. Il ne tient pas compte du compteur de boucles et n'effectuera pas de déchargement une fois arrivée à la destination cible. A la place, le conducteur s'arrête et désactive l'AutoDrive. 
+Ce mode est destiné à être utilisé comme mode de remplissage pour les travaux aux champs. Ainsi, les semoirs ou les pulvérisateurs peuvent être utilisés sur le terrain et, lorsqu'ils sont vides, envoyés à un point de remplissage. Une fois remplis, ils reviennent à leur destination cible (le champ où ils avaient commencé leur travail). Ce mode peut également être utilisé en conjonction avec le Courseplay. Il vous suffira d'avoir une course du courseplay chargée et d'activer la communication avec l'autodrive pour que les deux mods travaillent de concert.
+
+### 4.1 Couplage avec le courseplay (CP)
+Il y a deux étapes à réaliser dans l'ordre que vous souhaitez pour que votre conducteur puisse travailler dans un champ en suivant le courseplay et ensuite puisse aller se recharger en suivant un trajet Autodrive et revenir dans le champ pour continuer son travail.
+
+**Création de la course CP dans le champ**
+1.Depuis le menu des ouvriers, choisir la création de tâches CP:Travail.
+2.Positionner le départ de la course dans le champ souhaité en pointant le curseur dans le champ et en cliquant.
+3.Clic gauche pour placer le point de départ dans le champ.
+4.Ouvrir le générateur de courses.
+5.Choisir vos réglages pour le travail dans le champ.
+6.Ouvrir le gestionnaire de course pour enregistrer celle-ci dans un dossier.
+![GenerationCourseCP](https://user-images.githubusercontent.com/70093234/154101117-fbd59821-15fb-47c4-8623-43959f42ae89.png)
+
+**Paramétrage du ravitaillement Autodrive (AD)**
+1.Choix du champ où le conducteur devra se rendre.
+2.Choix de la destination où se rendre pour se ravitailler.
+3.Choix de la marchandise à charger.
+4.Mode chargement uniquement.
+5.Activation du dialogue avec le CP. Lorsque AD arrivera au champ désiré, il passera le relai à CP.
+6.Démarrage du trajet avec AD.
+![RavitaillementCP](https://user-images.githubusercontent.com/70093234/154104267-91760374-2791-4931-8680-65a22ab427b4.png)
+
+
+
+
+
+
 
 
 ## 5. Déchargement de batteuse/ensileuse ![ModeBatteuse](https://user-images.githubusercontent.com/70093234/153931377-98711077-f91d-40c2-8f53-c3ace5b45d7b.png)
