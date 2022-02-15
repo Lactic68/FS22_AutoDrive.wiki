@@ -29,6 +29,7 @@ Distance de détection du déclencheur avant d'atteindre le point de destination
 ![QuantiteBouclesTrajet](https://user-images.githubusercontent.com/70093234/154052646-224b3233-084f-42f9-84ba-7235293bd189.png)
 Choix de la quantité de boucles à effectuer pour le trajet
 
+
 ## 4. Ravitaillement ![ModeRavitaillement](https://user-images.githubusercontent.com/70093234/153931351-9617abb9-9c5d-411a-93b2-9184cf7d887e.png)
 Ce mode est très similaire au mode 'Pickup and Deliver' décrit précédemment, à quelques exceptions près. Il ne respecte pas le "compteur de répétition". Il n'y a qu'une destination de chargement et une destination cible à laquelle le conducteur s'arrête et désactive l'AutoDrive. Ce mode est destiné à être utilisé comme mode de remplissage pour les travaux aux champs. Ainsi, les semoirs ou les pulvérisateurs peuvent être démarrés sur le terrain, envoyés à un point de remplissage et revenir ensuite à la destination définie pour le champ. Ce mode peut également être utilisé en conjonction avec Courseplay. Vous devrez sélectionner 'Use AutoDrive for refill/unload' dans le HUD de Courseplay (qui ne fait pas partie de cette documentation).
 
