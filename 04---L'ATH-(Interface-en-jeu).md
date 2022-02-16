@@ -20,5 +20,8 @@ Par défaut, un clic milieu (sur la molette) de la souris fait apparaître le cu
 9. Paramètres de l'AD
 10. Activation du mode édition (clic droit pour un affichage des lignes). Obligatoire pour afficher l'ATH spécifique au mode édition.
 
+## ATH Mode Edition
+![AD-HUD-EditModeAvecPuce](https://user-images.githubusercontent.com/70093234/154360740-4841bda5-119c-4365-84de-bc542b807110.png)
+
 
 
