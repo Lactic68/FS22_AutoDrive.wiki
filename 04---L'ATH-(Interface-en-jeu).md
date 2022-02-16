@@ -2,4 +2,8 @@ L'ATH d'Autodrive apparaît automatiquement lorsque vous êtes dans un véhicule
 
 Certains boutons disposent d'une fonction secondaire accessible avec un clic droit pour par exemple basculer sur une valeur précédente et un clic gauche pour une valeur suivante. La liste des destinations enregistrées ainsi que les boutons de régulation des vitesses utilisent également la molette de la souris pour leurs réglages.
 
-Pour utiliser l'ATH, le curseur de la souris doit être visible. Par défaut, un clic milieu (sur la molette) active le curseur de la souris. Le raccourci peut être modifié dans les affectations des touches.
+Par défaut, un clic milieu (sur la molette) de la souris fait apparaître le curseur pour utiliser l'ATH. Le raccourci peut être modifié dans les affectations des touches.
+
+
+![AD-ATH-EnSituation](https://user-images.githubusercontent.com/70093234/154353740-d98bf5fd-5f42-44f0-b8d2-37411b86919f.png)
+
