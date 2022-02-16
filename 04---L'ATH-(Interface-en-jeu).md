@@ -18,7 +18,7 @@ Par défaut, un clic milieu (sur la molette) de la souris fait apparaître le cu
 7. Vitesse max dans le champ (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
 8. Vitesse max sur route (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
 9. Paramètres de l'AD
-10. Activation du mode édition (clic droit pour un affichage des lignes)
+10. Activation du mode édition (clic droit pour un affichage des lignes). Obligatoire pour afficher l'ATH spécifique au mode édition.
 
 
 
