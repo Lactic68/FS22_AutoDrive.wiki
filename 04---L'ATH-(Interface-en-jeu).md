@@ -12,7 +12,7 @@ Par défaut, un clic milieu (sur la molette) de la souris fait apparaître le cu
 1. Activation/Désactivation de l'AD
 2. Choix du mode AD (clic gauche pour le mode suivant, clic droit pour le mode précédent)
 3. Reprendre le trajet
-4. Rejoindre le parking enregistré
+4. Rejoindre le parking enregistré (clic droit pour enregistrer le point actif comme parking)
 5. Choix de la répétition du trajet (clic gauche pour la quantité suivante, clic droit pour la quantité précédente)
 6. Communication avec le Courseplay (CP)
 7. Vitesse max dans le champ (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
