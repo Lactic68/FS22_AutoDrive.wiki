@@ -64,7 +64,7 @@ Détermine comment le chauffeur se comportera lorsqu'il cherchera un chemin poss
 
 ![SNAG-0033](https://user-images.githubusercontent.com/70093234/154527205-c215592d-394c-4c22-9f34-5db381bc17b9.png) Le chauffeur est limité à la recherche de chemins possibles uniquement dans le champ.
 
-### 3. Evitement des cultures
+### 4. Evitement des cultures
 Détermine si la recherche de chemins possibles dans le champ doit tenir compte des cultures ou pas.
 
 ![SNAG-0034](https://user-images.githubusercontent.com/70093234/154529719-3b4a1084-fede-4111-b8b3-2b6cb74b3a0a.png) Les cultures seront évitées, dans la mesure du possible.
@@ -73,7 +73,28 @@ Détermine si la recherche de chemins possibles dans le champ doit tenir compte 
 
 
 ## ATH Mode Edition
-![AD-HUD-EditModeAvecPuce](https://user-images.githubusercontent.com/70093234/154360740-4841bda5-119c-4365-84de-bc542b807110.png)
+Ce mode est indispensable pour effectuer toutes les opérations de manipulations, créations, suppressions, éditions et enregistrements de points et destinations.
+
+![AD-HUD-EditModeAvecPuce](https://user-images.githubusercontent.com/70093234/154531214-1aa51c15-8432-41a6-a4ac-d266d3577823.png)
+
+1. Démarre l'enregistrement d'un trajet.
+
+Clic gauche pour démarrer l'enregistrement d'une voie à sens unique.
+
+Clic droit pour démarrer l'enregistrement d'une voie à double sens.
+
+MAJ Gauche + Clic gauche pour démarrer l'enregistrement d'une voie secondaire à sens unique.
+
+MAJ Gauche + Clic droit pour démarrer l'enregistrement d'une voie secondaire à double sens.
+
+2. Ouvrir le gestionnaire d'itinéraire pour permettre l'import et l'export de routes.
+
+3. Transformer le point actif (celui pointé par votre véhicule) en point de destination.
+
+4. Supprimer le point actif (celui pointé par votre véhicule).
+
+5. Renommer la destination actuellement sélectionnée dans la liste.
+
 
 
 
