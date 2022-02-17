@@ -6,6 +6,20 @@ Par défaut, un clic milieu (sur la molette) de la souris fait apparaître le cu
 
 ![AD-ATH-EnSituation](https://user-images.githubusercontent.com/70093234/154353740-d98bf5fd-5f42-44f0-b8d2-37411b86919f.png)
 
+## Les options d'affichage de l'ATH
+Il existe certains paramètres vous permettant de choisir la taille et le type d'ATH que vous souhaitez utiliser.
+![AD-ParametresATH](https://user-images.githubusercontent.com/70093234/154474484-cc485846-8829-4add-9902-ce01e9002968.png)
+### Taille de l'ATH
+Exprimé en pourcentage pour choisir la surface d'affichage de l'ATH. Un pourcentage plus grand ou plus petit n'affecte que la lisibilité et ne permet pas l'affichage de plus de boutons par exemple.
+### Afficher les infos-bulles
+Permet d'afficher dans la ligne de titre de l'ATH la fonction du bouton survolé avec le curseur.
+### Ajouter des paramètres à l'ATH
+Permet d'afficher le mode avancé de l'ATH avec certains paramètres qui autrement ne seraient accessibles qu'en entrant dans les paramètres.
+### ATH Large
+Active la version grande largeur de l'ATH pour obtenir une liste déroulante des destinations plus grande.
+
+
+
 ## ATH Standard
 ![AD-HUD-Simple-AvecPuces](https://user-images.githubusercontent.com/70093234/154356869-8d78ddfb-8034-4c82-9bc4-7f28a4548169.png)
 
@@ -19,6 +33,10 @@ Par défaut, un clic milieu (sur la molette) de la souris fait apparaître le cu
 8. Vitesse max sur route (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
 9. Paramètres de l'AD
 10. Activation du mode édition (clic droit pour un affichage des lignes). Obligatoire pour afficher l'ATH spécifique au mode édition.
+
+## ATH Mode avancé
+![AD-HUD-AdvancedModePuces](https://user-images.githubusercontent.com/70093234/154473547-ad2bb1ae-50c2-41be-ae72-544080cc29df.png)
+
 
 ## ATH Mode Edition
 ![AD-HUD-EditModeAvecPuce](https://user-images.githubusercontent.com/70093234/154360740-4841bda5-119c-4365-84de-bc542b807110.png)
