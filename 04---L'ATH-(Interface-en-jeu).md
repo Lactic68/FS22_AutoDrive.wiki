@@ -8,7 +8,7 @@ Par défaut, un clic milieu (sur la molette) de la souris fait apparaître le cu
 
 ## Les options d'affichage de l'ATH
 Il existe certains paramètres vous permettant de choisir la taille et le type d'ATH que vous souhaitez utiliser.
-![AD-ParametresATH](https://user-images.githubusercontent.com/70093234/154474484-cc485846-8829-4add-9902-ce01e9002968.png)
+
 ### Taille de l'ATH
 Exprimé en pourcentage pour choisir la surface d'affichage de l'ATH. Un pourcentage plus grand ou plus petit n'affecte que la lisibilité et ne permet pas l'affichage de plus de boutons par exemple.
 ### Afficher les infos-bulles
@@ -17,6 +17,8 @@ Permet d'afficher dans la ligne de titre de l'ATH la fonction du bouton survolé
 Permet d'afficher le mode avancé de l'ATH avec certains paramètres qui autrement ne seraient accessibles qu'en entrant dans les paramètres.
 ### ATH Large
 Active la version grande largeur de l'ATH pour obtenir une liste déroulante des destinations plus grande.
+
+![AD-ParametresATH](https://user-images.githubusercontent.com/70093234/154474484-cc485846-8829-4add-9902-ce01e9002968.png)
 
 
 
