@@ -57,9 +57,19 @@ Détermine le comportement du chauffeur lorsqu'il est en plein champ et doit en 
 ![SNAG-0031](https://user-images.githubusercontent.com/70093234/154518412-ce7f84b6-e4b8-4092-975d-fbe4a6627c5a.png) Le chauffeur détecte le point le plus proche pour sortir du champ pour ensuite poursuivre son trajet ou revenir en attente au point de destination du champ s'il n'est pas encore suffisamment rempli. Ce mode est à conseillé si vous avez tracé une route complète autour du champ pour fournir un itinéraire de sortie facilement accessible par les chauffeurs quelque soit leur position dans le champ. Autre exemple, le champ est entouré de clôtures ou de végétation en collision et vous souhaitez donner aux chauffeurs un itinéraire précis de sortie de champ.
 
 
+### 3. Recherche de trajectoires en plein champ
+Détermine comment le chauffeur se comportera lorsqu'il cherchera un chemin possible dans et depuis le champ.
 
+![SNAG-0032](https://user-images.githubusercontent.com/70093234/154526463-de6f10cd-f289-42d2-9b52-d64527bf14de.png)Le chauffeur est autorisé à couper à travers champ et n'est pas uniquement limité à la recherche de chemins à l'intérieur du champ.
 
+![SNAG-0033](https://user-images.githubusercontent.com/70093234/154527205-c215592d-394c-4c22-9f34-5db381bc17b9.png) Le chauffeur est limité à la recherche de chemins possibles uniquement dans le champ.
 
+### 3. Evitement des cultures
+Détermine si la recherche de chemins possibles dans le champ doit tenir compte des cultures ou pas.
+
+![SNAG-0034](https://user-images.githubusercontent.com/70093234/154529719-3b4a1084-fede-4111-b8b3-2b6cb74b3a0a.png) Les cultures seront évitées, dans la mesure du possible.
+
+![SNAG-0035](https://user-images.githubusercontent.com/70093234/154529838-85c56cf7-04fb-4317-becc-31a5e8375a88.png) La trajectoire ne tiendra pas compte des cultures. Ce mode s'active automatiquement si aucune trajectoire n'est trouvée au bout d'un certain temps lorsque l'évitement des cultures est activé.
 
 
 ## ATH Mode Edition
