@@ -79,9 +79,9 @@ Ce mode est indispensable pour effectuer toutes les opérations de manipulations
 
 1. Démarre l'enregistrement d'un trajet.
 
-Clic gauche pour démarrer l'enregistrement d'une voie à sens unique.
+> Clic gauche pour démarrer l'enregistrement d'une voie à sens unique.
 
-Clic droit pour démarrer l'enregistrement d'une voie à double sens.
+> Clic droit pour démarrer l'enregistrement d'une voie à double sens.
 
 MAJ Gauche + Clic gauche pour démarrer l'enregistrement d'une voie secondaire à sens unique.
 
