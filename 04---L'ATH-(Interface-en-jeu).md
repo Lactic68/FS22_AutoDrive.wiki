@@ -96,6 +96,8 @@ Ce mode est indispensable pour effectuer toutes les opérations de manipulations
 5. Renommer la destination actuellement sélectionnée dans la liste.
 
 ## ATH Large
+Augmente la largeur de l'ATH afin d'avoir plus de place pour afficher la liste des destinations possibles. Cette option concerne tous les ATH (Standard, Avancé et Edition).
+![AD-HUD-Large](https://user-images.githubusercontent.com/70093234/154534805-e465227b-2255-4d2a-b45a-00df344f5b07.png)
 
 
 
