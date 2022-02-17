@@ -29,7 +29,7 @@ Active la version grande largeur de l'ATH pour obtenir une liste déroulante des
 2. Choix du mode AD (clic gauche pour le mode suivant, clic droit pour le mode précédent)
 3. Reprendre le trajet
 4. Rejoindre le parking enregistré (clic droit pour enregistrer le point actif comme parking)
-5. Choix de la répétition du trajet (clic gauche pour la quantité suivante, clic droit pour la quantité précédente)
+5. Compteur de boucle. Permet de choisir la répétition du trajet (clic gauche pour la quantité suivante, clic droit pour la quantité précédente)
 6. Communication avec le Courseplay (CP)
 7. Vitesse max dans le champ (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
 8. Vitesse max sur route (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
@@ -40,7 +40,8 @@ Active la version grande largeur de l'ATH pour obtenir une liste déroulante des
 ![AD-HUD-AdvancedModePuces](https://user-images.githubusercontent.com/70093234/154473547-ad2bb1ae-50c2-41be-ae72-544080cc29df.png)
 ### 1. Gestion du cycle de chargement et livraison
 ![SNAG-0010](https://user-images.githubusercontent.com/70093234/154476366-5b57370f-b258-444f-96e1-eb817efe6851.png) Pas de cyclage, mode par défaut.
-![SNAG-0013](https://user-images.githubusercontent.com/70093234/154476506-8ab67648-0ca7-4c80-8f2b-575b98087feb.png) Cyclage parmi les tous les points de chargement présent dans le même dossier (ne fonctionne pas dans le dossier par défaut). Exemple : Vous disposez de deux silos à la ferme et vous souhaitez les vider équitablement. S'ils sont dans le même dossier, le chauffeur ira d'abord se charger au premier puis au second puis à nouveau au premier autant de fois qu'indiquer dans votre compteur de boucle (
+
+![SNAG-0013](https://user-images.githubusercontent.com/70093234/154476506-8ab67648-0ca7-4c80-8f2b-575b98087feb.png) Cyclage parmi les tous les points de chargement présent dans le même dossier (ne fonctionne pas dans le dossier par défaut). Exemple : Vous disposez de deux silos à la ferme et vous souhaitez les vider équitablement. S'ils sont dans le même dossier, le chauffeur ira d'abord se charger au premier puis au second puis à nouveau au premier et ainsi de suite. Le chauffeur le fera autant de fois qu'indiqué dans votre compteur de boucle (voir ATH standard, bouton 5).
 
 
 
