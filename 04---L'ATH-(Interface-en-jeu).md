@@ -47,6 +47,15 @@ Active la version grande largeur de l'ATH pour obtenir une liste déroulante des
 
 ![SNAG-0026](https://user-images.githubusercontent.com/70093234/154478238-62db7da4-9525-474b-bdf5-07e33d509722.png) Cyclage parmi tous les points de chargement et de livraison présents dans le même dossier (ne fonctionne pas dans le dossier par défaut). Exemple : Vous avez plusieurs points de chargement et Vous souhaitez alimenter plusieurs points de vente ou encore plusieurs couloirs d'un grand silo bunker. Vous devez avoir un dossier pour les points de chargement et un dossier pour les points de livraison. Ainsi, le chauffeur ira se charger au point A du dossier des points de chargement puis ira se décharger au point A du dossier des points de livraison, et ainsi de suite. Le chauffeur le fera autant de fois qu'indiqué dans votre compteur de boucle (voir ATH standard, bouton 5).
 
+### 2. Sortie de champ
+Détermine le comportement du chauffeur lorsqu'il est en plein champ et doit en sortir pour aller par exemple décharger sa benne.
+
+![SNAG-0027](https://user-images.githubusercontent.com/70093234/154483991-1c97cd01-5ad9-441a-a220-f55ef8522919.png) Le chauffeur revient au point de destination du champ et ensuite poursuit son trajet.
+
+![SNAG-0028](https://user-images.githubusercontent.com/70093234/154484417-6ddcb204-d7ff-4707-ac44-707df397730c.png)Le chauffeur revient au point de destination du champ et ensuite poursuit son trajet.
+
+
+
 
 
 
