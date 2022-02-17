@@ -34,7 +34,7 @@ Active la version grande largeur de l'ATH pour obtenir une liste déroulante des
 7. Vitesse max dans le champ (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
 8. Vitesse max sur route (clic gauche pour augmenter, clic droit pour baisser, molette pour un contrôle plus direct)
 9. Paramètres de l'AD
-10. Activation du mode édition (clic droit pour un affichage des lignes). Obligatoire pour afficher l'ATH spécifique au mode édition.
+10. Activation du mode édition (clic droit pour un affichage des lignes uniquement). Obligatoire pour afficher l'ATH spécifique au mode édition et ainsi pouvoir effectuer des enregistrements, des modifications ou des créations de destination et des manipulations de points.
 
 ## ATH avancé
 ![AD-HUD-AdvancedModePuces](https://user-images.githubusercontent.com/70093234/154473547-ad2bb1ae-50c2-41be-ae72-544080cc29df.png)
