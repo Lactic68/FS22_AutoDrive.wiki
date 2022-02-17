@@ -50,9 +50,12 @@ Active la version grande largeur de l'ATH pour obtenir une liste déroulante des
 ### 2. Sortie de champ
 Détermine le comportement du chauffeur lorsqu'il est en plein champ et doit en sortir pour aller par exemple décharger sa benne.
 
-![SNAG-0027](https://user-images.githubusercontent.com/70093234/154483991-1c97cd01-5ad9-441a-a220-f55ef8522919.png) Le chauffeur revient au point de destination du champ et ensuite poursuit son trajet.
+![SNAG-0027](https://user-images.githubusercontent.com/70093234/154483991-1c97cd01-5ad9-441a-a220-f55ef8522919.png) Le chauffeur revient au point de destination du champ et ensuite poursuit son trajet ou attend un prochain appel (s'il n'est pas encore plein par exemple).
 
-![SNAG-0028](https://user-images.githubusercontent.com/70093234/154484417-6ddcb204-d7ff-4707-ac44-707df397730c.png)Le chauffeur revient au point de destination du champ et ensuite poursuit son trajet.
+![SNAG-0028](https://user-images.githubusercontent.com/70093234/154484417-6ddcb204-d7ff-4707-ac44-707df397730c.png) Le chauffeur revient au 3ème point derrière le point de destination du champ et ensuite poursuit son trajet ou attend un prochain appel (s'il n'est pas encore plein par exemple). Ce mode est pratique si vous avez beaucoup de chauffeurs qui attendent au point de destination du champ. Ainsi, le chauffeur qui reviendra du champ se positionnera derrière la file d'attente des chauffeurs en attente.
+
+![SNAG-0031](https://user-images.githubusercontent.com/70093234/154518412-ce7f84b6-e4b8-4092-975d-fbe4a6627c5a.png) Le chauffeur détecte le point le plus proche pour sortir du champ pour ensuite poursuivre son trajet ou revenir en attente au point de destination du champ s'il n'est pas encore suffisamment rempli. Ce mode est à conseillé si vous avez tracé une route complète autour du champ pour fournir un itinéraire de sortie facilement accessible par les chauffeurs quelque soit leur position dans le champ. Autre exemple, le champ est entouré de clôtures ou de végétation en collision et vous souhaitez donner aux chauffeurs un itinéraire précis de sortie de champ.
+
 
 
 
