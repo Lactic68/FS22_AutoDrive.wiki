@@ -1,7 +1,7 @@
-# Création et gestion du réseau
+# Création du réseau
 Pour créer le réseau AD, vous avez la possibilité de partir du réseau qui sera automatiquement généré au premier chargement de votre carte pour ensuite l'adapter ; ou alors vous pouvez le créer en partant de zéro en enregistrant des trajets au fur et à mesure de vos déplacements les plus fréquents sur la carte.
 
-## Création automatique du réseau au premier lancement
+## Création automatique au premier lancement
 ![AD-AutomaticNetworkGeneration](https://user-images.githubusercontent.com/70093234/154722177-00c29f7d-16d9-4f95-a1b4-84e37ce1a0f1.png)
 
 Lors du premier chargement d'une carte avec AD installé, celui-ci vous demandera si vous souhaitez qu'il génère des trajets automatiquement en se basant sur les données suivantes : 
