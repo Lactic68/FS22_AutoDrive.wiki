@@ -94,8 +94,52 @@ Pour créer une voie en marche arrière, en mode édition clic gauche sur le bou
 # Gestion des destinations
 Votre réseau AD n'est utile que pour permettre à vos chauffeurs de se rendre à des destinations bien précises. Il est donc indispensable de créer des destinations et si possible de les organiser par dossier pour une meilleure visibilité. Il est par exemple recommandé de stocker toutes les entrées de champs dans un dossier (voir un par dizaine pour des cartes disposant de beaucoup de champs), de même pour les points de ventes ou de production.
 
+Un point de destination est toujours matérialisé par cette icône avec son nom qui apparaît au dessus.
+
+![SNAG-0036](https://user-images.githubusercontent.com/70093234/154803374-43891697-31bf-4854-9d23-e7936c96b021.png)
+
+Si vous avez activé l'option dans les paramètres, les points de destinations apparaissent également dans le PDA, au menu des ouvriers.
+
+![SNAG-0037](https://user-images.githubusercontent.com/70093234/154803512-5b2b60c0-5f34-4b68-b409-764f48870b35.png)
+
+## Paramètres d'affichage dans le PDA
+Vous disposez de deux paramètres dans les options AD pour interagir avec les points de destination dans le PDA au menu des ouvriers.
+* L'affichage des marqueurs sur la carte
+* La commutation des marqueurs pour vous permettre de le choisir en tant que destination juste en cliquant dessus
+
+![AD-Afficher les marqueurs](https://user-images.githubusercontent.com/70093234/154803606-70baf9aa-91b6-4f1c-a8c5-35828c775c0d.png)
+
+
 ## Ajout d'une destination
+En mode édition, positionnez votre véhicule de sorte que son pointeur (ligne rouge) soit sur le point qui doit devenir un point de destination puis cliquez sur le bouton "Créer une nouvelle destination". Il vous restera a nommer la destination. Les destinations sont automatiquement triées par ordre alphabétique dans la liste.
 
-## Suppression d'une destination
+![SNAG-0038](https://user-images.githubusercontent.com/70093234/154803160-f07a7794-e8be-4233-9580-f449d9a67ece.png)
 
-## Renommage d'une destination
+## Supprimer ou renommer une destination
+En mode édition, sélectionnez la destination à supprimer depuis la liste des destinations. Celle-ci va s'afficher dans l'ATH comme étant votre destination. Cliquez sur le bouton de renommage pour avoir la possibilité de supprimer ou de renommer le point de destination.
+
+Dans l'exemple ci-dessous nous souhaitons soit renommer ou supprimer la destination Atelier.
+
+![SNAG-0039](https://user-images.githubusercontent.com/70093234/154803728-8c519edb-cd29-4d85-98cc-8bb9762acc18.png)
+
+![SNAG-0040](https://user-images.githubusercontent.com/70093234/154803758-f901bff3-8a5d-4a08-9bb1-f032e8d99861.png)
+
+## Création d'un dossier
+En mode édition, lorsque vous ouvrez la liste des destinations, vous verrez apparaître une icône verte avec un plus pour vous permettre de créer un dossier. Les dossiers sont également triés par ordre alphabétique.
+
+![SNAG-0041](https://user-images.githubusercontent.com/70093234/154804594-c524ea84-6aa7-463b-b2c5-488f896ec7d2.png)
+
+## Déplacement d'une destination dans un dossier
+En mode édition, dans la liste des destinations, tout en restant appuyé avec le clic gauche sur la destination, glissez là dans le dossier désiré.
+
+## Suppression d'un dossier
+En mode édition, dans la liste des destinations, et seulement si le dossier est vide, vous aurez la possibilité de le supprimer en cliquant sur l'icône rouge à côté de celui-ci.
+
+![SNAG-0042](https://user-images.githubusercontent.com/70093234/154805821-7f43daba-c132-4650-b54d-98ec86a6e170.png)
+
+## Paramètres des dossiers
+L'utilisation des dossiers dans la liste des destinations est activable ou non dans les paramètres AD (3ème onglet, "utiliser les dossiers").
+Il est recommandé d'utiliser les dossiers pour organiser votre liste de destination et pour utiliser les fonctions avancées de cyclage entre les points de chargement d'un même dossier et les points de déchargement d'un autre dossier par exemple.
+
+
+
