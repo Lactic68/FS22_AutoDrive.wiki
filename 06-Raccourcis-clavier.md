@@ -21,6 +21,8 @@ Enregistrer une ligne brune : Shift gauche + clic droit sur ![BoutonREC](https:/
 
 Changer la priorité d'une voie (verte/bleue à orange/brune) : SHIFT gauche + clic gauche sur le point pour convertir la voie avant et après lui
 
+Tracer une voie courbe : Clic gauche sur le point de départ (il doit au moins y avoir un point précédent derrière lui), ensuite survoler avec le curseur le point d'arrivé de la courbe (qui lui aussi doit avoir des points suivants) et avec la roulette de la souris gérer la courbure souhaitée
+
 # Points
 en mode édition
 
