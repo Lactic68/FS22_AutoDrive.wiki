@@ -26,7 +26,9 @@ en mode édition
 
 Afficher/masquer les points : CTRL droite ou clic droit sur ![BoutonEdit](https://user-images.githubusercontent.com/70093234/154808169-020ef92e-634c-43d9-8846-a77c96ab2f09.png)
 
-Connecter automatiquement pendant la création : maintenir CTRL gauche + clic gauche pour poser les points
+Création d'un point : CTRL gauche et un clic à l'endroit où faire apparaître le point
+
+Connecter automatiquement en voie verte pendant la création : maintenir CTRL gauche + clic gauche pour poser les points
 
 Création d'une la ligne verte : Clic gauche sur le 1er point, clic gauche sur le 2ème point
 
