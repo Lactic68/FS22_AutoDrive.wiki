@@ -39,4 +39,5 @@ Création d'une la ligne brune (d'une voie déjà orange) : Clic gauche sur le 2
 Création d'une la ligne turquoise (en arrière) : Clic gauche sur le 1er point, SHIFT droite + clic gauche sur le 2ème point
 
 Suppression d'un point : Maintenir ALT gauche et clic gauche sur le point à supprimer
+
 Déplacement d'un point : Maintenir le clic droit dessus et le déplacer
