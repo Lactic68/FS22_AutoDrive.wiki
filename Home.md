@@ -1,4 +1,10 @@
 ![ADLogo](https://user-images.githubusercontent.com/70093234/153912878-4f5bb68e-9c42-468c-bf52-4076152af80a.png)
+
+Retrouvez également [le guide complet sur UniversSimu](https://www.univers-simu.com/modhub/farming-simulator-22/scripts/autodrive-farming-simulator-22-notre-guide-complet-17278/) avec notamment les réseaux préconstruits pour les maps les plus courantes.
+
+![ArticleUniversSimu](https://user-images.githubusercontent.com/70093234/155140597-a9b029aa-80c5-4629-8c4d-570941b755d5.png)
+
+
 # Présentation
 
 AutoDrive est un outil polyvalent permettant à vos véhicules de circuler de manière autonome au sein de n'importe quelle carte de Farming Simulator 22. Le mod s'appuie sur un réseau interconnecté de points enregistrés et de destinations personnalisées que vous aurez placés méticuleusement sur la carte.
