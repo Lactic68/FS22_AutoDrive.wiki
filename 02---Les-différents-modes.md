@@ -4,7 +4,7 @@ AutoDrive propose différents modes pour effectuer différentes actions.
 
 
 ## 1. Conduite ![ModeConduite](https://user-images.githubusercontent.com/70093234/153931261-95fd4e54-276d-4fc0-9c3e-709aaf04f224.png)
-Dans ce mode, le véhicule si dirigera vers le point le plus approprié (selon sa direction et sa distance actuelle) ou simplement le plus proche puis calculera automatiquement le chemin le plus court entre ce point et la destination sélectionnée afin de s'y rendre en conduite autonome. Il s'agit du mode le plus simple et le mieux adapté pour tester vos nouveaux itinéraires.
+Dans ce mode, le véhicule se dirigera vers le point le plus approprié (selon sa direction et sa distance actuelle) ou simplement le plus proche puis calculera automatiquement le chemin le plus court entre ce point et la destination sélectionnée afin de s'y rendre en conduite autonome. Il s'agit du mode le plus simple et le mieux adapté pour tester vos nouveaux itinéraires.
 
 
 ## 2. Livraison ![ModeDechargement](https://user-images.githubusercontent.com/70093234/153931293-e15dc8a9-9aa3-447c-8bc4-d487aa903692.png)
