@@ -32,15 +32,15 @@ Création d'un point : CTRL gauche et un clic à l'endroit où faire apparaître
 
 Connecter automatiquement en voie verte pendant la création : maintenir CTRL gauche + clic gauche pour poser les points
 
-Création d'une la ligne verte : Clic gauche sur le 1er point, clic gauche sur le 2ème point
+Création d'une ligne verte : Clic gauche sur le 1er point, clic gauche sur le 2ème point
 
-Création d'une la ligne bleue (d'une voie déjà verte) : Clic gauche sur le 2ème point, clic gauche sur le 1er point
+Création d'une ligne bleue (d'une voie déjà verte) : Clic gauche sur le 2ème point, clic gauche sur le 1er point
 
-Création d'une la ligne orange : Clic gauche sur le 1er point, SHIFT Gauche + clic gauche sur le 2ème point
+Création d'une ligne orange : Clic gauche sur le 1er point, SHIFT Gauche + clic gauche sur le 2ème point
 
-Création d'une la ligne brune (d'une voie déjà orange) : Clic gauche sur le 2ème point, SHIFT gauche + clic gauche sur le 1er point
+Création d'une ligne brune (d'une voie déjà orange) : Clic gauche sur le 2ème point, SHIFT gauche + clic gauche sur le 1er point
 
-Création d'une la ligne turquoise (en arrière) : Clic gauche sur le 1er point, SHIFT droite + clic gauche sur le 2ème point
+Création d'une ligne turquoise (en arrière) : Clic gauche sur le 1er point, SHIFT droite + clic gauche sur le 2ème point
 
 Suppression d'un point : Maintenir ALT gauche et clic gauche sur le point à supprimer
 
