@@ -118,7 +118,7 @@ En mode édition, positionnez votre véhicule de sorte que son pointeur (ligne r
 ## Supprimer ou renommer une destination
 En mode édition, sélectionnez la destination à supprimer depuis la liste des destinations. Celle-ci va s'afficher dans l'ATH comme étant votre destination. Cliquez sur le bouton de renommage pour avoir la possibilité de supprimer ou de renommer le point de destination.
 
-Dans l'exemple ci-dessous nous souhaitons soit renommer ou supprimer la destination Atelier.
+Dans l'exemple ci-dessous nous souhaitons soit renommer, soit supprimer la destination Atelier.
 
 ![SNAG-0039](https://user-images.githubusercontent.com/70093234/154803728-8c519edb-cd29-4d85-98cc-8bb9762acc18.png)
 
