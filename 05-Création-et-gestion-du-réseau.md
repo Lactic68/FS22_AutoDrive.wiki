@@ -130,7 +130,7 @@ En mode édition, lorsque vous ouvrez la liste des destinations, vous verrez app
 ![SNAG-0041](https://user-images.githubusercontent.com/70093234/154804594-c524ea84-6aa7-463b-b2c5-488f896ec7d2.png)
 
 ## Déplacement d'une destination dans un dossier
-En mode édition, dans la liste des destinations, tout en restant appuyé avec le clic gauche sur la destination, glissez là dans le dossier désiré.
+En mode édition, dans la liste des destinations, tout en restant appuyé avec le clic gauche sur la destination, glissez-la dans le dossier désiré.
 
 ## Suppression d'un dossier
 En mode édition, dans la liste des destinations, et seulement si le dossier est vide, vous aurez la possibilité de le supprimer en cliquant sur l'icône rouge à côté de celui-ci.
